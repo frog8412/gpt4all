@@ -16,4 +16,4 @@ Below are the recommended and minimum system requirements for GPT4All.
 | **GPU**       | Anything Direct3D 11/12 or OpenGL 2.1 capable                   | M1 (integrated GPU) |
 | **OS**        | Windows 10, Ubuntu 22.04 LTS, or other compatible Linux         | macOS Monterey 12.6 |
 
-Note that Windows and Linux PCs with ARM CPUs are not currently supported.
+Note that Linux PCs with ARM CPUs are not currently supported.
